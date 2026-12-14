@@ -2,7 +2,7 @@
 
 # Nestling
 
-If a baby monitor goes quiet, how do you know it’s still working?
+Our baby monitor has trouble getting a signal through the concrete between floors. I used the Wi-Fi we already have to carry the audio and video instead.
 
 I built Nestling to let two people use the same camera without having to agree on how to listen. One can leave the audio on with the phone locked. The other can watch the video and hear the room only when there’s a sound.
 
@@ -11,6 +11,8 @@ I built Nestling to let two people use the same camera without having to agree o
 *The live screen on an Android phone. With background audio on, I can turn off the screen and keep listening.*
 
 ## What happens when the room goes quiet
+
+If a baby monitor goes quiet, how do you know it’s still working?
 
 In **On sound** mode, the app keeps a fraction of a second of audio in memory. When a sound crosses the threshold, playback starts just before it. That way, you hear the beginning of the sound that triggered it.
 
