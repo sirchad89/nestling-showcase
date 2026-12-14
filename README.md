@@ -6,7 +6,7 @@ If a baby monitor goes quiet, how do you know it’s still working?
 
 I built Nestling to let two people use the same camera without having to agree on how to listen. One can leave the audio on with the phone locked. The other can watch the video and hear the room only when there’s a sound.
 
-<a href="assets/listening.png"><img src="assets/listening.png" alt="Nestling showing a live view of a Christmas tree, the sound meter and continuous listening with background audio on" width="360"></a>
+<a href="assets/nestling-live-screen.png"><img src="assets/nestling-live-screen.png" alt="Nestling showing a live view of a Christmas tree, the sound meter and continuous listening with background audio on" width="360"></a>
 
 *The live screen on an Android phone. With background audio on, I can turn off the screen and keep listening.*
 
