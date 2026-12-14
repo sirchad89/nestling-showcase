@@ -2,9 +2,9 @@
 
 # Nestling
 
-Our baby monitor has trouble getting a signal through the concrete between floors. I used the Wi-Fi we already have to carry the audio and video instead.
+I built a custom baby monitor and Android app to work around signal loss through reinforced concrete. An existing router streams live video and audio from a USB webcam to the app over Wi-Fi.
 
-I built Nestling to let two people use the same camera without having to agree on how to listen. One can leave the audio on with the phone locked. The other can watch the video and hear the room only when there’s a sound.
+Each phone has its own listening settings. One person can leave the audio on with the phone locked. The other can watch the video and hear the room only when there’s a sound.
 
 <a href="assets/nestling-live-screen.png"><img src="assets/nestling-live-screen.png" alt="Nestling showing a live view of a Christmas tree, the sound meter and continuous listening with background audio on" width="360"></a>
 
